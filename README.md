@@ -29,6 +29,6 @@ Every person, post, language, event and grant in the demo is a placeholder. The 
 
 ## Credits
 
-Designed and written by Yuzheng Shi, entered as Team 4 (Yuzheng Shi, Sai Wang, Marcus). The jam was hosted by the Indigenomics Institute.
+Designed and written by Yuzheng Shi. The jam was hosted by the Indigenomics Institute.
 
 OCAP® is a registered trademark of the First Nations Information Governance Centre (FNIGC).
